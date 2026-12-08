@@ -11,10 +11,11 @@ Currently working on **Frappe Live**: AI-led onboarding of ERPNext and all Frapp
 <!-- stats:start -->
 | Merged PRs | Open PRs | Frappe repos contributed to |
 |:-:|:-:|:-:|
-| **5** | 3 | 1 |
+| **6** | 3 | 2 |
 
 **Merged**
 
+- [frappe/suite#1626](https://github.com/frappe/suite/pull/1626): fix(calendar): strike through cancelled events in the grid (2026-12-08)
 - [frappe/crm#3596](https://github.com/frappe/crm/pull/3596): feat: copy button for email and mobile no in deal contacts (backport #3585) (2026-11-25)
 - [frappe/crm#3585](https://github.com/frappe/crm/pull/3585): feat: copy button for email and mobile no in deal contacts (2026-11-25)
 - [frappe/crm#3575](https://github.com/frappe/crm/pull/3575): fix(views): apply saved view filters when the list loads before views (2026-11-24)
@@ -27,7 +28,7 @@ Currently working on **Frappe Live**: AI-led onboarding of ERPNext and all Frapp
 - [frappe/crm#3560](https://github.com/frappe/crm/pull/3560): fix(calendar): event panel opens deal in new tab, copies shareable details, aligns description
 - [frappe/helpdesk#4066](https://github.com/frappe/helpdesk/pull/4066): feat(skills): add helpdesk-implementation skill
 
-Merged by repo: frappe/crm (5)
+Merged by repo: frappe/crm (5), frappe/suite (1)
 
 <sub>Updated daily from GitHub. [See all my PRs](https://github.com/pulls?q=is%3Apr+author%3AMauliMogal+org%3Afrappe)</sub>
 <!-- stats:end -->
