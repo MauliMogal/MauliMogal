@@ -11,7 +11,7 @@ Currently working on **Frappe Live**: AI-led onboarding of ERPNext and all Frapp
 <!-- stats:start -->
 | Merged PRs | Open PRs | Frappe repos contributed to |
 |:-:|:-:|:-:|
-| **6** | 3 | 2 |
+| **6** | 4 | 2 |
 
 **Merged**
 
@@ -24,6 +24,7 @@ Currently working on **Frappe Live**: AI-led onboarding of ERPNext and all Frapp
 
 **In review**
 
+- [frappe/suite#1829](https://github.com/frappe/suite/pull/1829): feat(writer): set the text a link shows
 - [frappe/crm#3562](https://github.com/frappe/crm/pull/3562): feat(booking): search booking pages
 - [frappe/crm#3560](https://github.com/frappe/crm/pull/3560): fix(calendar): event panel opens deal in new tab, copies shareable details, aligns description
 - [frappe/helpdesk#4066](https://github.com/frappe/helpdesk/pull/4066): feat(skills): add helpdesk-implementation skill
