@@ -1,4 +1,4 @@
-name: Update open source stats
+name: Update stats picture
 
 on:
   schedule:
@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   update:
@@ -21,8 +22,14 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit if changed
         run: |
-          git diff --quiet README.md && exit 0
+          git add assets
+          git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898729+github-actions[bot]@users.noreply.github.com"
-          git commit -am "Update open source stats"
+          git commit -m "Update stats picture"
           git push
+      # GitHub turns off daily runs after 60 quiet days. This keeps them on.
+      - name: Stay on
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/stats.yml/enable"
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
